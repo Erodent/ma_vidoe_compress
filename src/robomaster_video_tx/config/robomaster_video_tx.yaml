@@ -1,0 +1,19 @@
+# c:\Users\Realnt\Desktop\hero_vt\Pacific_doorlock_sniper\src\robomaster_video_tx\config\robomaster_video_tx.yaml
+# RoboMaster图传链路数据发送模块配置文件
+
+# 串口配置
+serial_port: "/dev/ttyUSB0"  # 串口设备路径，根据实际连接修改
+baud_rate: 921600            # 波特率，必须为921600
+
+# 发送配置
+send_rate_hz: 50             # 发送频率(Hz)，最大50Hz
+queue_size: 100              # 发送队列大小，防止数据丢失
+
+# 调试配置
+enable_debug: false          # 是否启用详细调试输出
+
+# 注意事项：
+# 1. 确保串口设备权限正确，可能需要 sudo chmod 666 /dev/ttyUSB0
+# 2. 波特率必须设置为921600，否则无法与图传模块通信
+# 3. 发送频率建议设置为30-50Hz，过高可能导致串口拥塞
+# 4. 在Windows系统中，串口路径通常为 COM1, COM2 等

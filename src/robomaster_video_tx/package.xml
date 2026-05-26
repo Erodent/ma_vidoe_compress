@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>robomaster_video_tx</name>
+  <version>0.1.0</version>
+  <description>
+    RoboMaster video transmission module - sends video data via serial port to official transmission module.
+    Implements RoboMaster protocol with CRC8/CRC16 checksums and data chunking.
+  </description>
+  <maintainer email="dev@example.com">developer</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <depend>doorlock_sniper</depend>
+  <depend>libboost-system-dev</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
